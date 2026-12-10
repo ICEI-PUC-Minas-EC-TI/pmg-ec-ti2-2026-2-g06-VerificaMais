@@ -1,38 +1,21 @@
 cff-version: 1.2.0
 message: Please cite this software using these metadata.
-# title: Sigla/Nome + descrição curta (até 80 caracteres)
-title: "[SIGLA/Nome] - Descrição curta do projeto (até 80 caracteres)"
-# abstract: Descrição completa do projeto (até 500 caracteres)
-abstract: "[Descrição completa do projeto, até 500 caracteres. Descreva o objetivo, a solução proposta, as tecnologias utilizadas e os principais resultados.]"
-# Adicione ou remova autores conforme a composição da equipe.
-# Para cada integrante, preencha family-names com o sobrenome e given-names com os demais nomes.
-# Mantenha os professores como autores quando essa for a orientação da disciplina.
+title: "Verifica+ - Avalia o risco de golpes, fake news e conteúdo gerado por IA"
+abstract: "O Verifica+ é um MVP web que ajuda idosos e pessoas com pouca familiaridade tecnológica a identificar golpes,
+          fake news e conteúdo gerado por IA. O usuário envia texto, print ou voz e recebe nível de risco, elementos suspeitos,
+          explicação simples e recomendação, sem afirmar certeza. Usa Google Gemini (texto e visão) e Web Speech API, em JavaScript puro.
+          Resultado: análise multimodal, chat assistente e controles éticos (alerta de dados sensíveis e defesa contra injeção de prompt)."
+
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names:
-  - name-suffix: Professor
-    affiliation: PUC Minas
-    family-names: 
-    given-names: 
-  - name-suffix: Professor
-    affiliation: PUC Minas
-    family-names: 
-    given-names: 
-keywords:
-  - 
-  - 
-repository-code: 
+  - family-names: Silva 
+    given-names: Raphael Antônio
+
+  - family-names: Ferreira Leite
+    given-names: Sérgio José Filho
+  
+keywords: Acessibilidade, Inclusão digital, Segurança digital, Verificação de informações.
+  
+repository-code: ICEI-PUC-Minas-EC-TI/pmg-ec-ti2-2026-2-g06-VerificaMais
 license: CC-BY-4.0
 version: 1.0.0
-# date-released: data da entrega final, no formato AAAA-MM-DD
-date-released: AAAA-MM-DD
+date-released: 2026-12-10
